@@ -1,4 +1,4 @@
-"""Central configuration for the sentiment pipeline."""
+"""Central configuration for the sentiment pipeline."    ""
 
 from dataclasses import dataclass
 from pathlib import Path
