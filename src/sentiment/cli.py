@@ -10,7 +10,7 @@ from .config import Config
 from .data import generate_synthetic_reviews, load_dataset
 from .predict import load_model, predict_csv, predict_texts
 from .train import train_and_save
-
+  
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="sentiment", description="Review sentiment classifier.")
