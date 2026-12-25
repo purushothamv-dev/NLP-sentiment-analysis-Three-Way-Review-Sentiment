@@ -1,4 +1,4 @@
-"""Text cleaning and tokenization, including simple negation handling.
+""     "Text cleaning and tokenization, including simple negation handling.
 
 "The food was not good." becomes tokens such as "not", "NOT_good", so the model
 can tell "good" apart from "not good". Negation scope ends at punctuation or "but".
